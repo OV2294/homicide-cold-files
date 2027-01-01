@@ -18,10 +18,7 @@ dist/
 *.egg-info/
 .eggs/
 
-# Local model artefacts (recreated by pipeline.py)
-outputs/model.joblib
-outputs/*.pkl
-outputs/*.pickle
+
 
 # Local secrets and environment variables
 .env
