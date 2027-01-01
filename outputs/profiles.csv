@@ -1,0 +1,6 @@
+Cluster,City,VictimRace,VictimSex,AgeGroup,Cases
+0,Chicago,Black,Male,Young adult,10348
+1,Chicago,Black,Male,Adult,7078
+2,Chicago,Hispanic,Male,Young adult,4234
+3,Chicago,Black,Female,Adult,2794
+4,Dallas,Unknown,Unknown,Unknown,2050

@@ -1,0 +1,5 @@
+Model,CV ROC AUC,Test accuracy,Test F1,Test ROC AUC
+Gradient Boosting,0.67,0.626,0.631,0.677
+Random Forest,0.665,0.617,0.637,0.664
+Logistic Regression,0.663,0.616,0.63,0.663
+Decision Tree,0.637,0.589,0.545,0.636

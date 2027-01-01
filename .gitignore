@@ -1,0 +1,47 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging/build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local model artefacts (recreated by pipeline.py)
+outputs/model.joblib
+outputs/*.pkl
+outputs/*.pickle
+
+# Local secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating-system/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep the project datasets, generated analysis outputs, and website assets tracked.
+# They are used by the dashboard/website and help document the project results.
