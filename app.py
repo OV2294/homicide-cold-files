@@ -21,6 +21,22 @@ st.markdown("""<style>
 [data-testid="stSidebar"] label p{color:#e0a8a8;text-transform:uppercase;letter-spacing:1px;font-size:.8rem}
 [data-testid="stSidebar"] [data-baseweb="select"]>div{background:#14080a;border-color:#5c0a10}
 [data-testid="stSidebar"] [data-baseweb="tag"]{background:#8d0a15}
+.tape{max-width:100%}
+.stApp{overflow-x:hidden}
+@media (max-width:640px){
+.block-container{padding:3.5rem .8rem 2rem}
+.tape{font-size:10px;letter-spacing:2px;transform:none}
+.hero{padding:16px 14px;margin:10px 0 14px;border-left-width:5px;font-size:.9rem}
+.hero h1{font-size:1.6rem;letter-spacing:2px;line-height:1.2}
+[data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]){flex-direction:row;flex-wrap:wrap;gap:.6rem}
+[data-testid="stHorizontalBlock"]:has([data-testid="stMetric"])>[data-testid="stColumn"]{flex:1 1 calc(50% - .6rem);min-width:calc(50% - .6rem);width:calc(50% - .6rem)}
+[data-testid="stMetric"]{padding:10px}
+[data-testid="stMetricValue"]{font-size:1.4rem}
+[data-baseweb="tab-list"]{overflow-x:auto;scrollbar-width:none}
+[data-baseweb="tab"]{flex-shrink:0}
+h2{font-size:1.4rem!important}h3{font-size:1.15rem!important}
+.stDownloadButton button{width:100%}
+}
 </style>
 <div class="tape">""" + "CRIME SCENE · DO NOT CROSS · " * 8 + """</div>
 <div class="hero"><h1>HOMICIDE · COLD FILES</h1>Unclosed cases across US cities · Washington Post data</div>""",
